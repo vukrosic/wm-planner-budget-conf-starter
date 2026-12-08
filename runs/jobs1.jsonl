@@ -1,0 +1,60 @@
+{"tag": "push-weak-rs-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 32, "iters": 1, "steps": 300}}
+{"tag": "push-weak-rs-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 128, "iters": 1, "steps": 300}}
+{"tag": "push-weak-cem-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 8, "iters": 4, "steps": 300}}
+{"tag": "push-weak-cem-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 32, "iters": 4, "steps": 300}}
+{"tag": "push-weak-mppi-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4, "steps": 300}}
+{"tag": "push-weak-mppi-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4, "steps": 300}}
+{"tag": "push-mid-rs-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 32, "iters": 1, "steps": 600}}
+{"tag": "push-mid-rs-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 128, "iters": 1, "steps": 600}}
+{"tag": "push-mid-cem-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 8, "iters": 4, "steps": 600}}
+{"tag": "push-mid-cem-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 32, "iters": 4, "steps": 600}}
+{"tag": "push-mid-mppi-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4, "steps": 600}}
+{"tag": "push-mid-mppi-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4, "steps": 600}}
+{"tag": "push-base-rs-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 32, "iters": 1}}
+{"tag": "push-base-rs-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 128, "iters": 1}}
+{"tag": "push-base-cem-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 8, "iters": 4}}
+{"tag": "push-base-cem-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 32, "iters": 4}}
+{"tag": "push-base-mppi-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4}}
+{"tag": "push-base-mppi-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4}}
+{"tag": "push-strong-rs-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 32, "iters": 1, "depth": 3}}
+{"tag": "push-strong-rs-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "rs", "K": 128, "iters": 1, "depth": 3}}
+{"tag": "push-strong-cem-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 8, "iters": 4, "depth": 3}}
+{"tag": "push-strong-cem-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 32, "iters": 4, "depth": 3}}
+{"tag": "push-strong-mppi-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4, "depth": 3}}
+{"tag": "push-strong-mppi-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4, "depth": 3}}
+{"tag": "push-true-rs-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_rs", "K": 32, "iters": 1}}
+{"tag": "push-true-rs-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_rs", "K": 128, "iters": 1}}
+{"tag": "push-true-cem-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_cem", "K": 8, "iters": 4}}
+{"tag": "push-true-cem-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_cem", "K": 32, "iters": 4}}
+{"tag": "push-true-mppi-b32", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_mppi", "K": 8, "iters": 4}}
+{"tag": "push-true-mppi-b128", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_mppi", "K": 32, "iters": 4}}
+{"tag": "wind-weak-rs-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 32, "iters": 1, "steps": 300}}
+{"tag": "wind-weak-rs-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 128, "iters": 1, "steps": 300}}
+{"tag": "wind-weak-cem-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 8, "iters": 4, "steps": 300}}
+{"tag": "wind-weak-cem-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 32, "iters": 4, "steps": 300}}
+{"tag": "wind-weak-mppi-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4, "steps": 300}}
+{"tag": "wind-weak-mppi-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4, "steps": 300}}
+{"tag": "wind-mid-rs-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 32, "iters": 1, "steps": 600}}
+{"tag": "wind-mid-rs-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 128, "iters": 1, "steps": 600}}
+{"tag": "wind-mid-cem-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 8, "iters": 4, "steps": 600}}
+{"tag": "wind-mid-cem-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 32, "iters": 4, "steps": 600}}
+{"tag": "wind-mid-mppi-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4, "steps": 600}}
+{"tag": "wind-mid-mppi-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4, "steps": 600}}
+{"tag": "wind-base-rs-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 32, "iters": 1}}
+{"tag": "wind-base-rs-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 128, "iters": 1}}
+{"tag": "wind-base-cem-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 8, "iters": 4}}
+{"tag": "wind-base-cem-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 32, "iters": 4}}
+{"tag": "wind-base-mppi-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4}}
+{"tag": "wind-base-mppi-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4}}
+{"tag": "wind-strong-rs-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 32, "iters": 1, "depth": 3}}
+{"tag": "wind-strong-rs-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "rs", "K": 128, "iters": 1, "depth": 3}}
+{"tag": "wind-strong-cem-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 8, "iters": 4, "depth": 3}}
+{"tag": "wind-strong-cem-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 32, "iters": 4, "depth": 3}}
+{"tag": "wind-strong-mppi-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 8, "iters": 4, "depth": 3}}
+{"tag": "wind-strong-mppi-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 32, "iters": 4, "depth": 3}}
+{"tag": "wind-true-rs-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_rs", "K": 32, "iters": 1}}
+{"tag": "wind-true-rs-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_rs", "K": 128, "iters": 1}}
+{"tag": "wind-true-cem-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_cem", "K": 8, "iters": 4}}
+{"tag": "wind-true-cem-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_cem", "K": 32, "iters": 4}}
+{"tag": "wind-true-mppi-b32", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_mppi", "K": 8, "iters": 4}}
+{"tag": "wind-true-mppi-b128", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_mppi", "K": 32, "iters": 4}}

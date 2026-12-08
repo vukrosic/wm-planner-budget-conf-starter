@@ -1,0 +1,36 @@
+{"tag": "push-base-cem-b512-i2", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 256, "iters": 2}}
+{"tag": "push-base-cem-b512-i8", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 64, "iters": 8}}
+{"tag": "push-base-cem-b512-i16", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 32, "iters": 16}}
+{"tag": "push-base-mppi-b512-i2", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 256, "iters": 2}}
+{"tag": "push-base-mppi-b512-i8", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 64, "iters": 8}}
+{"tag": "push-base-mppi-b512-i16", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 32, "iters": 16}}
+{"tag": "push-strong-cem-b512-i2", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 256, "iters": 2, "depth": 3}}
+{"tag": "push-strong-cem-b512-i8", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 64, "iters": 8, "depth": 3}}
+{"tag": "push-strong-cem-b512-i16", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "cem", "K": 32, "iters": 16, "depth": 3}}
+{"tag": "push-strong-mppi-b512-i2", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 256, "iters": 2, "depth": 3}}
+{"tag": "push-strong-mppi-b512-i8", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 64, "iters": 8, "depth": 3}}
+{"tag": "push-strong-mppi-b512-i16", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "mppi", "K": 32, "iters": 16, "depth": 3}}
+{"tag": "push-true-cem-b512-i2", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_cem", "K": 256, "iters": 2}}
+{"tag": "push-true-cem-b512-i8", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_cem", "K": 64, "iters": 8}}
+{"tag": "push-true-cem-b512-i16", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_cem", "K": 32, "iters": 16}}
+{"tag": "push-true-mppi-b512-i2", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_mppi", "K": 256, "iters": 2}}
+{"tag": "push-true-mppi-b512-i8", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_mppi", "K": 64, "iters": 8}}
+{"tag": "push-true-mppi-b512-i16", "script": "wm.py", "args": {"task": "push", "episodes": 192, "planner": "true_mppi", "K": 32, "iters": 16}}
+{"tag": "wind-base-cem-b512-i2", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 256, "iters": 2}}
+{"tag": "wind-base-cem-b512-i8", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 64, "iters": 8}}
+{"tag": "wind-base-cem-b512-i16", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 32, "iters": 16}}
+{"tag": "wind-base-mppi-b512-i2", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 256, "iters": 2}}
+{"tag": "wind-base-mppi-b512-i8", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 64, "iters": 8}}
+{"tag": "wind-base-mppi-b512-i16", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 32, "iters": 16}}
+{"tag": "wind-strong-cem-b512-i2", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 256, "iters": 2, "depth": 3}}
+{"tag": "wind-strong-cem-b512-i8", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 64, "iters": 8, "depth": 3}}
+{"tag": "wind-strong-cem-b512-i16", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "cem", "K": 32, "iters": 16, "depth": 3}}
+{"tag": "wind-strong-mppi-b512-i2", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 256, "iters": 2, "depth": 3}}
+{"tag": "wind-strong-mppi-b512-i8", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 64, "iters": 8, "depth": 3}}
+{"tag": "wind-strong-mppi-b512-i16", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "mppi", "K": 32, "iters": 16, "depth": 3}}
+{"tag": "wind-true-cem-b512-i2", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_cem", "K": 256, "iters": 2}}
+{"tag": "wind-true-cem-b512-i8", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_cem", "K": 64, "iters": 8}}
+{"tag": "wind-true-cem-b512-i16", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_cem", "K": 32, "iters": 16}}
+{"tag": "wind-true-mppi-b512-i2", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_mppi", "K": 256, "iters": 2}}
+{"tag": "wind-true-mppi-b512-i8", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_mppi", "K": 64, "iters": 8}}
+{"tag": "wind-true-mppi-b512-i16", "script": "wm.py", "args": {"task": "wind", "episodes": 192, "planner": "true_mppi", "K": 32, "iters": 16}}
